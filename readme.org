@@ -1,5 +1,5 @@
 #+title: Advent of Code 2026
 
-| Day   | Part 1 | Part 2 | org-mode Notebook | Tangled code |
-|-------+--------+--------+-------------------+--------------|
-| Day 1 |        |        |                   |              |
+| Day   | Part 1 | Part 2 | Solution    |
+|-------+--------+--------+-------------|
+| Day 1 | ✅     | ✅     | [[file:day-01/solution.jl][solution.jl]] |
